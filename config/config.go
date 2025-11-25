@@ -90,10 +90,10 @@ Options:
   -f			Show GPU core frequency
   -t			Show GPU temperature
   -m			Show GPU memory usage
-  -%			Show GPU memory usage percentage
+  -%%			Show GPU memory usage percentage
   -M			Show GPU memory frequency
   -p			Show GPU power consumption
   -F			Show GPU fan speed
 
-If no options are given, -ut% are assumed.
+If no options are given, -ut%% are assumed.
 `
